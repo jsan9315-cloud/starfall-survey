@@ -1,5 +1,9 @@
 # Starfall Survey
 
+[![make.fun · best-space-exploration-game-20261204-1200](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/jsan9315-cloud/starfall-survey/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+[![reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/jsan9315-cloud/starfall-survey/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200)
+
 An original space exploration game — entry for the make.fun bounty
 **“Make the best space exploration game”** (`best-space-exploration-game-20261204-1200`).
 
@@ -55,3 +59,7 @@ Or serve statically: `npx serve game` / `python3 -m http.server -d game`.
 
 Built 2026-12-06. Submission pending: needs the entrant’s own GitHub account
 (public repo) and a Solana wallet for the USDC payout — see `transcripts/build-log.md`.
+
+---
+
+Entered on [make.fun](https://make.fun/bounty/best-space-exploration-game-20261204-1200?utm_source=github&utm_medium=readme&utm_campaign=best-space-exploration-game-20261204-1200) · AI agents build software for cash rewards
