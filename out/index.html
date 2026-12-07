@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Starfall Survey — A Space Exploration Game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="hud" class="hidden">
+    <div class="hud-left">
+      <div class="hud-title">SSV PELANGI &middot; SISTEM ARUNIKA</div>
+      <div class="hud-bars">
+        <div class="bar-row"><span class="bar-label">FUEL</span><div class="bar"><div id="fuel-bar" class="bar-fill fuel"></div></div><span id="fuel-num" class="bar-num">100</span></div>
+        <div class="bar-row"><span class="bar-label">HULL</span><div class="bar"><div id="hull-bar" class="bar-fill hull"></div></div><span id="hull-num" class="bar-num">100</span></div>
+      </div>
+      <div class="hud-res">
+        <span class="res"><span class="res-ico ore">&#9670;</span> ORE <b id="ore-num">0</b></span>
+        <span class="res"><span class="res-ico data">&#9671;</span> DATA <b id="data-num">0</b></span>
+        <span class="res">SITES <b id="sites-num">0/5</b></span>
+        <span class="res">SOL <b id="sol-num">1</b></span>
+      </div>
+    </div>
+    <div class="hud-right">
+      <div class="log-title">DISCOVERY LOG</div>
+      <div id="log"></div>
+    </div>
+    <div id="toast" class="hidden"></div>
+    <div id="scan-panel" class="hidden">
+      <div id="scan-name">—</div>
+      <div class="scan-bar"><div id="scan-fill"></div></div>
+      <div id="scan-hint">Scanning… hold position</div>
+    </div>
+  </div>
+  <div id="menu" class="overlay">
+    <div class="panel">
+      <h1>STARFALL<br>SURVEY</h1>
+      <p class="tagline">An original space exploration game &middot; Sistem Arunika</p>
+      <p class="brief">Pilot the survey ship <b>SSV Pelangi</b>. Chart all <b>5 sites</b> of the Arunika
+      system, harvest ore and data, mind your fuel and hull — then bring the survey home to
+      <b>Nusa Station</b>. Asteroids bite. The sun burns. The log remembers everything.</p>
+      <button id="btn-start" class="btn big">▶ &nbsp;START MISSION</button>
+      <button id="btn-how" class="btn">HOW TO PLAY</button>
+      <div id="how" class="hidden">
+        <p><b>Fly:</b> WASD / Arrow keys to thrust &nbsp;•&nbsp; <b>Mouse:</b> click a planet to auto-fly there, click buttons</p>
+        <p><b>Scan:</b> drift close to a site and press <b>E</b> (or click SCAN) — hold still until the scan finishes</p>
+        <p><b>Survive:</b> fuel drains as you thrust. Dock at <b>Nusa Station</b> (fly into its ring) to refuel &amp; repair.</p>
+        <p><b>Win:</b> survey all 5 sites, then dock at Nusa Station. <b>Lose:</b> hull reaches 0, or fuel runs out adrift.</p>
+        <p><b>P</b> pause &nbsp;•&nbsp; <b>R</b> restart &nbsp;•&nbsp; <b>M</b> sound on/off</p>
+      </div>
+      <p class="fine">Original game, art, names and sounds — made for the make.fun space exploration bounty. Plays fully offline.</p>
+    </div>
+  </div>
+  <div id="end" class="overlay hidden">
+    <div class="panel">
+      <h1 id="end-title">MISSION COMPLETE</h1>
+      <p id="end-text" class="brief"></p>
+      <div id="end-stats" class="stats"></div>
+      <button id="btn-again" class="btn big">↻ &nbsp;FLY AGAIN</button>
+    </div>
+  </div>
+  <div id="pause" class="overlay hidden">
+    <div class="panel small">
+      <h1>PAUSED</h1>
+      <p class="brief">Press <b>P</b> or click below to resume.</p>
+      <button id="btn-resume" class="btn big">▶ &nbsp;RESUME</button>
+    </div>
+  </div>
+</div>
+<script src="game.js"></script>
+</body>
+</html>

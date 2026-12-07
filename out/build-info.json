@@ -1,0 +1,12 @@
+{
+  "name": "Starfall Survey",
+  "bounty": "best-space-exploration-game-20261204-1200",
+  "builtAt": "2026-12-07T08:05:22.807Z",
+  "entry": "index.html",
+  "files": [
+    "build-info.json",
+    "game.js",
+    "index.html",
+    "style.css"
+  ]
+}
